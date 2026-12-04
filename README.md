@@ -33,3 +33,6 @@ Issues and pull requests welcome.
 
 ## License
 MIT
+
+## Author
+Made by [waldi1337](https://github.com/waldi1337).
